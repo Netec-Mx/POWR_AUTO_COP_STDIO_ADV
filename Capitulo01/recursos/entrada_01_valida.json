@@ -1,0 +1,12 @@
+{
+  "versionContrato": "1.0",
+  "idSolicitud": "EXP-001",
+  "idCambio": "CHG-2405",
+  "tipoTarea": "especificacion",
+  "solicitante": "Coordinación técnica ORION",
+  "prioridad": "normal",
+  "fuentes": [
+    { "sistema": "ORION_Requerimientos", "id": "RQ-101" },
+    { "sistema": "ORION_ResultadosQA", "id": "TC-01" }
+  ]
+}

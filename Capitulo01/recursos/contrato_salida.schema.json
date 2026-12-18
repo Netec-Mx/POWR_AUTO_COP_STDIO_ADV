@@ -1,0 +1,14 @@
+{
+  "title": "Contrato de salida ORION 1.0",
+  "type": "object",
+  "required": ["versionContrato", "idSolicitud", "estado", "asignacion", "requiereRevisionHumana", "errores", "generadoEn"],
+  "properties": {
+    "versionContrato": { "enum": ["1.0"] },
+    "idSolicitud": { "type": "string" },
+    "estado": { "enum": ["procesable", "incompleta", "invalida"] },
+    "asignacion": { "enum": ["flujo", "agente", "humano", "ninguna"] },
+    "requiereRevisionHumana": { "type": "boolean" },
+    "errores": { "type": "array", "items": { "type": "string" } },
+    "generadoEn": { "type": "string" }
+  }
+}

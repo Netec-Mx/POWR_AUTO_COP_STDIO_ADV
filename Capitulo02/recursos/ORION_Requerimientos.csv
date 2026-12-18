@@ -1,0 +1,8 @@
+Título,Descripcion,Prioridad,EstadoReq,Componente,Responsable
+RQ-101,El servicio de notificaciones 3.0 envía avisos de pago en menos de 5 segundos (p95),Alta,Aprobado,Notificaciones,Arquitectura
+RQ-102,Las plantillas de correo admiten variables de cliente sin mostrar datos sensibles,Alta,Aprobado,Plantillas,Seguridad
+RQ-103,El reintento automático se ejecuta hasta 3 veces con espera exponencial,Media,Aprobado,Notificaciones,Desarrollo
+RQ-104,El registro de auditoría conserva cada envío durante 12 meses,Alta,Aprobado,Auditoria,Cumplimiento
+RQ-105,El panel operativo muestra la cola pendiente con un retraso máximo de 60 segundos,Media,En analisis,Monitoreo,Operaciones
+RQ-106,Compatibilidad con el canal SMS heredado,Baja,Retirado,Canales,Producto
+RQ-107,La desactivación de un canal no detiene los demás canales,Media,Aprobado,Canales,Desarrollo

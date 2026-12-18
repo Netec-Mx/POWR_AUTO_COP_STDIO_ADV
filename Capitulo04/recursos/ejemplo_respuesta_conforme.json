@@ -1,0 +1,18 @@
+{
+  "versionContrato": "1.0",
+  "tipo": "especificacion",
+  "idCambio": "CHG-2405",
+  "secciones": [
+    { "titulo": "Alcance del cambio", "contenido": "El cambio actualiza el servicio de notificaciones a la versión 3.0 y cubre plantillas, reintentos, auditoría y canales.", "fuentes": ["RQ-101", "RQ-102", "RQ-103", "RQ-104", "RQ-107"] },
+    { "titulo": "Comportamiento esperado", "contenido": "Los avisos de pago se envían en menos de 5 segundos (p95) y la desactivación de un canal no detiene los demás.", "fuentes": ["RQ-101", "RQ-107"] },
+    { "titulo": "Evidencia de pruebas", "contenido": "TC-01 midió una latencia p95 de 3.2 s. TC-05 encontró una retención de 6 meses frente a los 12 requeridos.", "fuentes": ["RQ-101", "RQ-104"] },
+    { "titulo": "Riesgos y limitaciones", "contenido": "RQ-103 tiene resultados contradictorios y RQ-107 tiene la prueba bloqueada.", "fuentes": ["RQ-103", "RQ-107"] }
+  ],
+  "fuentesCitadas": ["RQ-101", "RQ-102", "RQ-103", "RQ-104", "RQ-107"],
+  "limitaciones": ["RQ-103: TC-03 aprobada y TC-04 fallida en el mismo escenario.", "RQ-104: la prueba TC-05 falló.", "RQ-107: la prueba TC-07 está bloqueada."],
+  "preguntasAbiertas": ["¿Cuál de los resultados de RQ-103 corresponde a la configuración vigente?"],
+  "comunicacion": {
+    "tecnica": "Especificación de CHG-2405 lista para revisión. RQ-101 y RQ-102 con evidencia aprobada; RQ-103 contradictorio; RQ-104 fallido; RQ-107 bloqueado.",
+    "ejecutiva": "La especificación del cambio está lista para revisión. Dos puntos ya están comprobados y tres requieren atención antes de liberar."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Contrato de error ORION 1.0",
+  "type": "object",
+  "required": ["versionContrato", "idSolicitud", "codigo", "mensaje", "origen", "generadoEn"],
+  "properties": {
+    "versionContrato": { "enum": ["1.0"] },
+    "idSolicitud": { "type": "string" },
+    "codigo": { "enum": ["E-JSON-01", "E-CONTRATO-01", "E-ACCESO-01", "E-AGENTE-01", "E-AGENTE-02"] },
+    "mensaje": { "type": "string" },
+    "campos": { "type": "array", "items": { "type": "string" } },
+    "origen": { "type": "string" },
+    "generadoEn": { "type": "string" }
+  }
+}

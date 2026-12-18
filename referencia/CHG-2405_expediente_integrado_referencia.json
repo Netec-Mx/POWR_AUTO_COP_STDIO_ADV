@@ -1,0 +1,178 @@
+{
+  "versionContrato": "1.0",
+  "idCambio": "CHG-2405",
+  "generadoEn": "2026-12-18T00:00:00Z",
+  "fuentes": [
+    {
+      "sistema": "ORION_Requerimientos",
+      "elementos": 7
+    },
+    {
+      "sistema": "ORION_ResultadosQA",
+      "elementos": 9
+    }
+  ],
+  "requerimientos": [
+    {
+      "id": "RQ-101",
+      "clave": "RQ101",
+      "descripcion": "El servicio de notificaciones 3.0 envía avisos de pago en menos de 5 segundos (p95)",
+      "prioridad": "Alta",
+      "estado": "Aprobado",
+      "categoria": "con_evidencia",
+      "resultados": [
+        "Aprobada"
+      ],
+      "casos": [
+        "TC-01"
+      ],
+      "evidencias": [
+        "EV-01 latencia p95 de 3.2 s en 500 envíos"
+      ],
+      "procedencia": {
+        "lista": "ORION_Requerimientos",
+        "idElemento": 1
+      }
+    },
+    {
+      "id": "RQ-102",
+      "clave": "RQ102",
+      "descripcion": "Las plantillas de correo admiten variables de cliente sin mostrar datos sensibles",
+      "prioridad": "Alta",
+      "estado": "Aprobado",
+      "categoria": "duplicado",
+      "resultados": [
+        "Aprobada"
+      ],
+      "casos": [
+        "TC-02"
+      ],
+      "evidencias": [
+        "EV-02 revisión de 12 plantillas sin datos sensibles"
+      ],
+      "procedencia": {
+        "lista": "ORION_Requerimientos",
+        "idElemento": 2
+      }
+    },
+    {
+      "id": "RQ-103",
+      "clave": "RQ103",
+      "descripcion": "El reintento automático se ejecuta hasta 3 veces con espera exponencial",
+      "prioridad": "Media",
+      "estado": "Aprobado",
+      "categoria": "contradiccion",
+      "resultados": [
+        "Aprobada",
+        "Fallida"
+      ],
+      "casos": [
+        "TC-03",
+        "TC-04"
+      ],
+      "evidencias": [
+        "EV-03 3 reintentos observados con espera 2-4-8 s",
+        "EV-04 4 reintentos observados en el mismo escenario"
+      ],
+      "procedencia": {
+        "lista": "ORION_Requerimientos",
+        "idElemento": 3
+      }
+    },
+    {
+      "id": "RQ-104",
+      "clave": "RQ104",
+      "descripcion": "El registro de auditoría conserva cada envío durante 12 meses",
+      "prioridad": "Alta",
+      "estado": "Aprobado",
+      "categoria": "con_evidencia",
+      "resultados": [
+        "Fallida"
+      ],
+      "casos": [
+        "TC-05"
+      ],
+      "evidencias": [
+        "EV-05 retención configurada en 6 meses"
+      ],
+      "procedencia": {
+        "lista": "ORION_Requerimientos",
+        "idElemento": 4
+      }
+    },
+    {
+      "id": "RQ-105",
+      "clave": "RQ105",
+      "descripcion": "El panel operativo muestra la cola pendiente con un retraso máximo de 60 segundos",
+      "prioridad": "Media",
+      "estado": "En analisis",
+      "categoria": "ausencia",
+      "resultados": [],
+      "casos": [],
+      "evidencias": [],
+      "procedencia": {
+        "lista": "ORION_Requerimientos",
+        "idElemento": 5
+      }
+    },
+    {
+      "id": "RQ-106",
+      "clave": "RQ106",
+      "descripcion": "Compatibilidad con el canal SMS heredado",
+      "prioridad": "Baja",
+      "estado": "Retirado",
+      "categoria": "retirado",
+      "resultados": [
+        "Aprobada"
+      ],
+      "casos": [
+        "TC-06"
+      ],
+      "evidencias": [
+        "EV-06 envío por SMS heredado"
+      ],
+      "procedencia": {
+        "lista": "ORION_Requerimientos",
+        "idElemento": 6
+      }
+    },
+    {
+      "id": "RQ-107",
+      "clave": "RQ107",
+      "descripcion": "La desactivación de un canal no detiene los demás canales",
+      "prioridad": "Media",
+      "estado": "Aprobado",
+      "categoria": "con_evidencia",
+      "resultados": [
+        "Bloqueada"
+      ],
+      "casos": [
+        "TC-07"
+      ],
+      "evidencias": [
+        "EV-07 ambiente sin segundo canal habilitado"
+      ],
+      "procedencia": {
+        "lista": "ORION_Requerimientos",
+        "idElemento": 7
+      }
+    }
+  ],
+  "huerfanos": [
+    {
+      "idCaso": "TC-08",
+      "referencia": "RQ-109",
+      "clave": "RQ109",
+      "resultado": "Aprobada"
+    }
+  ],
+  "resumen": {
+    "total": 7,
+    "conEvidencia": 3,
+    "duplicados": 1,
+    "contradicciones": 1,
+    "ausencias": 1,
+    "retirados": 1,
+    "huerfanos": 1
+  }
+}

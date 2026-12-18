@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "required": ["versionContrato", "tipo", "idCambio", "secciones", "fuentesCitadas", "limitaciones", "preguntasAbiertas", "comunicacion"],
+  "properties": {
+    "versionContrato": { "type": "string" },
+    "tipo": { "type": "string" },
+    "idCambio": { "type": "string" },
+    "secciones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["titulo", "contenido", "fuentes"],
+        "properties": {
+          "titulo": { "type": "string" },
+          "contenido": { "type": "string" },
+          "fuentes": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "fuentesCitadas": { "type": "array", "items": { "type": "string" } },
+    "limitaciones": { "type": "array", "items": { "type": "string" } },
+    "preguntasAbiertas": { "type": "array", "items": { "type": "string" } },
+    "comunicacion": {
+      "type": "object",
+      "required": ["tecnica", "ejecutiva"],
+      "properties": { "tecnica": { "type": "string" }, "ejecutiva": { "type": "string" } }
+    }
+  }
+}

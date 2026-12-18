@@ -1,0 +1,10 @@
+Título,ReqRef,Resultado,Ambiente,FechaEjecucion,Evidencia
+TC-01,RQ-101,Passed,QA,2026-11-20,EV-01 latencia p95 de 3.2 s en 500 envíos
+TC-02,rq-102,Passed,QA,2026-11-20,EV-02 revisión de 12 plantillas sin datos sensibles
+TC-02,RQ 102,Passed,QA,2026-11-20,EV-02 revisión de 12 plantillas sin datos sensibles
+TC-03,RQ-103,Passed,QA,2026-11-21,EV-03 3 reintentos observados con espera 2-4-8 s
+TC-04,RQ103,Failed,QA,2026-11-21,EV-04 4 reintentos observados en el mismo escenario
+TC-05,RQ-104,Failed,QA,2026-11-22,EV-05 retención configurada en 6 meses
+TC-06,RQ-106,Passed,QA,2026-11-22,EV-06 envío por SMS heredado
+TC-07,rq 107,Blocked,QA,2026-11-23,EV-07 ambiente sin segundo canal habilitado
+TC-08,RQ-109,Passed,QA,2026-11-23,EV-08 prueba sin requerimiento registrado

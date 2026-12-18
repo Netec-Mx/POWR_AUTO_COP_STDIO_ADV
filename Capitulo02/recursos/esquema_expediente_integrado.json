@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "required": ["versionContrato", "idCambio", "generadoEn", "fuentes", "requerimientos", "huerfanos", "resumen"],
+  "properties": {
+    "versionContrato": { "type": "string" },
+    "idCambio": { "type": "string" },
+    "generadoEn": { "type": "string" },
+    "fuentes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sistema", "elementos"],
+        "properties": { "sistema": { "type": "string" }, "elementos": { "type": "integer" } }
+      }
+    },
+    "requerimientos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "clave", "descripcion", "prioridad", "estado", "categoria", "resultados", "casos", "evidencias", "procedencia"],
+        "properties": {
+          "id": { "type": "string" },
+          "clave": { "type": "string" },
+          "descripcion": { "type": "string" },
+          "prioridad": { "type": "string" },
+          "estado": { "type": "string" },
+          "categoria": { "type": "string" },
+          "resultados": { "type": "array", "items": { "type": "string" } },
+          "casos": { "type": "array", "items": { "type": "string" } },
+          "evidencias": { "type": "array", "items": { "type": "string" } },
+          "procedencia": {
+            "type": "object",
+            "required": ["lista", "idElemento"],
+            "properties": { "lista": { "type": "string" }, "idElemento": { "type": "integer" } }
+          }
+        }
+      }
+    },
+    "huerfanos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["idCaso", "referencia", "clave", "resultado"],
+        "properties": {
+          "idCaso": { "type": "string" },
+          "referencia": { "type": "string" },
+          "clave": { "type": "string" },
+          "resultado": { "type": "string" }
+        }
+      }
+    },
+    "resumen": {
+      "type": "object",
+      "required": ["total", "conEvidencia", "duplicados", "contradicciones", "ausencias", "retirados", "huerfanos"],
+      "properties": {
+        "total": { "type": "integer" },
+        "conEvidencia": { "type": "integer" },
+        "duplicados": { "type": "integer" },
+        "contradicciones": { "type": "integer" },
+        "ausencias": { "type": "integer" },
+        "retirados": { "type": "integer" },
+        "huerfanos": { "type": "integer" }
+      }
+    }
+  }
+}

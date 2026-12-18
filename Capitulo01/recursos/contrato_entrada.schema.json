@@ -1,0 +1,25 @@
+{
+  "title": "Contrato de entrada ORION 1.0",
+  "type": "object",
+  "required": ["versionContrato", "idSolicitud", "idCambio", "tipoTarea", "solicitante", "fuentes"],
+  "properties": {
+    "versionContrato": { "enum": ["1.0"] },
+    "idSolicitud": { "type": "string", "pattern": "^EXP-[0-9]{3}$" },
+    "idCambio": { "type": "string", "pattern": "^CHG-[0-9]{4}$" },
+    "tipoTarea": { "enum": ["reporte", "especificacion", "criterios", "pipeline"] },
+    "solicitante": { "type": "string", "minLength": 3 },
+    "prioridad": { "enum": ["normal", "critica"] },
+    "fuentes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["sistema", "id"],
+        "properties": {
+          "sistema": { "enum": ["ORION_Requerimientos", "ORION_ResultadosQA", "ExpedienteTecnico"] },
+          "id": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}
