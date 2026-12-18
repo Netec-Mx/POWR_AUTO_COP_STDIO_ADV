@@ -41,7 +41,7 @@ Al finalizar este laboratorio, será capaz de:
 ### Requisitos de Acceso y Entorno
 
 - Sitio SharePoint de prácticas con permiso para crear listas y bibliotecas (ver [Setup Guide](../SETUP_GUIDE.md)).
-- Descargar la carpeta [recursos](recursos/) de este capítulo.
+- Descargar la carpeta [recursos](https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO_ADV/tree/main/Capitulo02/recursos) de este capítulo.
 
 ---
 

@@ -41,7 +41,7 @@ Al finalizar este laboratorio, será capaz de:
 ### Requisitos de Acceso y Entorno
 
 - Organización de [Azure DevOps](https://dev.azure.com/) con un proyecto donde pueda crear repositorios y pipelines (ver [Setup Guide](../SETUP_GUIDE.md)).
-- Descargar la carpeta [recursos](recursos/) de este capítulo.
+- Descargar la carpeta [recursos](https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO_ADV/tree/main/Capitulo06/recursos) de este capítulo.
 
 ---
 
@@ -59,7 +59,7 @@ Al finalizar este laboratorio, será capaz de:
 
 | Archivo | Uso |
 | :--- | :--- |
-| [orion-notificaciones/](recursos/orion-notificaciones/) | Código de ejemplo: `src/plantillas.py`, `tests/test_plantillas.py`, `requirements.txt`, `README.md` (Paso 1). |
+| [orion-notificaciones/](https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO_ADV/tree/main/Capitulo06/recursos/orion-notificaciones) | Código de ejemplo: `src/plantillas.py`, `tests/test_plantillas.py`, `requirements.txt`, `README.md` (Paso 1). |
 | [FT-01_lineamientos_pipeline.md](recursos/FT-01_lineamientos_pipeline.md) | Documento fuente del pipeline (Paso 2). |
 
 ### Datos constantes de este laboratorio
@@ -87,7 +87,7 @@ Al finalizar este laboratorio, será capaz de:
 **Objetivo:** Tener el código que validará el pipeline.
 
 1. Abrir [Azure DevOps](https://dev.azure.com/), entrar al proyecto asignado y seleccionar **Repos > Files**. En el selector de repositorios (parte superior), seleccionar **+ New repository**: tipo **Git**, nombre `orion-notificaciones`, marcar **Add a README** y seleccionar **Create**.
-2. En la raíz, seleccionar **...** (junto al nombre del repositorio) **> Upload file(s)**, cargar `requirements.txt` y `README.md` de [orion-notificaciones](recursos/orion-notificaciones/) (reemplazar el README) y seleccionar **Commit**.
+2. En la raíz, seleccionar **...** (junto al nombre del repositorio) **> Upload file(s)**, cargar `requirements.txt` y `README.md` de [orion-notificaciones](https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO_ADV/tree/main/Capitulo06/recursos/orion-notificaciones) (reemplazar el README) y seleccionar **Commit**.
 3. Seleccionar **... > New > Folder**, nombre de carpeta `src`, nombre del archivo nuevo `__init__.py`, y hacer **Commit** con el archivo vacío. Dentro de `src`, usar **Upload file(s)** para cargar `plantillas.py`.
 4. Repetir para la carpeta `tests` con `__init__.py` vacío y `test_plantillas.py`.
 5. Comprobar que el repositorio tiene `README.md`, `requirements.txt`, `src/__init__.py`, `src/plantillas.py`, `tests/__init__.py` y `tests/test_plantillas.py`.

@@ -42,7 +42,7 @@ Al finalizar este laboratorio, será capaz de:
 
 - Haber completado la [Setup Guide](../SETUP_GUIDE.md): entorno de capacitación con Dataverse, permisos para crear soluciones y Approvals aprovisionado.
 - Acceso a [Power Automate](https://make.powerautomate.com/) y a [Outlook](https://outlook.office.com/) con la cuenta del curso.
-- Descargar la carpeta [recursos](recursos/) de este capítulo.
+- Descargar la carpeta [recursos](https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO_ADV/tree/main/Capitulo01/recursos) de este capítulo.
 
 ---
 

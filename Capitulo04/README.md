@@ -41,7 +41,7 @@ Al finalizar este laboratorio, será capaz de:
 ### Requisitos de Acceso y Entorno
 
 - Acceso a [Copilot Studio](https://copilotstudio.microsoft.com/) en el **mismo entorno** que la solución `ORION_Expediente`, con permiso para **publicar** (ver [Setup Guide](../SETUP_GUIDE.md)).
-- Descargar la carpeta [recursos](recursos/) de este capítulo.
+- Descargar la carpeta [recursos](https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO_ADV/tree/main/Capitulo04/recursos) de este capítulo.
 
 ---
 

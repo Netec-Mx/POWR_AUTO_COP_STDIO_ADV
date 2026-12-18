@@ -40,7 +40,7 @@ Al finalizar este laboratorio, será capaz de:
 ### Requisitos de Acceso y Entorno
 
 - Los mismos de la Práctica 4.
-- Descargar la carpeta [recursos](recursos/) de este capítulo.
+- Descargar la carpeta [recursos](https://github.com/Netec-Mx/POWR_AUTO_COP_STDIO_ADV/tree/main/Capitulo05/recursos) de este capítulo.
 
 ---
 
